@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 import os
+import sys
+import tempfile
 from pathlib import Path
 from typing import List, Optional
 
-os.environ.setdefault("MPLCONFIGDIR", "/tmp/matplotlib_cache")
+os.environ.setdefault("MPLCONFIGDIR", os.path.join(tempfile.gettempdir(), "matplotlib_cache"))
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -59,6 +61,11 @@ class ShorelineDetectionWindow(QMainWindow):
     def __init__(self, project_root: str | Path = ".") -> None:
         super().__init__()
         self.project_root = Path(project_root).resolve()
+        self.export_root = (
+            Path.home() / "Desktop"
+            if getattr(sys, "frozen", False)
+            else self.project_root / "results"
+        )
         self.cloud: Optional[PointCloudData] = None
         self.reference_poly: Optional[Polygon | MultiPolygon] = None
         self.last_results: List[DetectionResult] = []
@@ -539,7 +546,11 @@ class ShorelineDetectionWindow(QMainWindow):
         file_path, _ = QFileDialog.getSaveFileName(
             self,
             "Zapisz wyekstrahowaną linię brzegową",
-            str(self.project_root / "results" / "polygons" / f"{self.cloud.name}_exported.geojson"),
+            str(
+                self.export_root / f"{self.cloud.name}_exported.geojson"
+                if getattr(sys, "frozen", False)
+                else self.export_root / "polygons" / f"{self.cloud.name}_exported.geojson"
+            ),
             "GeoJSON (*.geojson);;Shapefile (*.shp);;GeoPackage (*.gpkg)",
         )
         if file_path:
@@ -557,7 +568,11 @@ class ShorelineDetectionWindow(QMainWindow):
         file_path, _ = QFileDialog.getSaveFileName(
             self,
             "Zapisz wykres",
-            str(self.project_root / "results" / "plots" / f"{self.cloud.name}_gui_plot.png"),
+            str(
+                self.export_root / f"{self.cloud.name}_gui_plot.png"
+                if getattr(sys, "frozen", False)
+                else self.export_root / "plots" / f"{self.cloud.name}_gui_plot.png"
+            ),
             "Obraz PNG (*.png);;Dokument PDF (*.pdf)",
         )
         if file_path:
@@ -570,7 +585,7 @@ class ShorelineDetectionWindow(QMainWindow):
         file_path, _ = QFileDialog.getSaveFileName(
             self,
             "Zapisz tabelę metryk CSV",
-            str(self.project_root / "results" / "gui_metrics.csv"),
+            str(self.export_root / "gui_metrics.csv"),
             "Plik CSV (*.csv)",
         )
         if file_path:

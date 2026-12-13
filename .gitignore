@@ -18,3 +18,8 @@ data/raw/
 .DS_Store
 .idea/
 .vscode/
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec

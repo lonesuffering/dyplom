@@ -15,7 +15,7 @@ def main() -> None:
         action="store_true",
         help="Render GUI views in offscreen mode and save thesis screenshots to results/plots/",
     )
-    args = parser.parse_args()
+    args, _ = parser.parse_known_args()
 
     if args.save_screenshots:
         os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
@@ -26,12 +26,17 @@ def main() -> None:
     app = QApplication(sys.argv)
     app.setStyle("Fusion")
 
-    root = Path(__file__).resolve().parent
+    if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS"):
+        root = Path(sys._MEIPASS)
+    else:
+        root = Path(__file__).resolve().parent
+
     window = ShorelineDetectionWindow(project_root=root)
     window.show()
 
     if args.save_screenshots:
-        plots_dir = root / "results" / "plots"
+        out_base = Path.cwd() if getattr(sys, "frozen", False) else root
+        plots_dir = out_base / "results" / "plots"
         plots_dir.mkdir(parents=True, exist_ok=True)
 
         # 1. Screenshot of Adaptive Alpha-Shape single view on Zbiornik_3
@@ -40,7 +45,7 @@ def main() -> None:
         app.processEvents()
         out1 = plots_dir / "GUI_widok_autorski_adaptive.png"
         window.grab().save(str(out1))
-        print(f"Zapisano zrzut ekranu GUI (widok pojedynczy): {out1.relative_to(root)}")
+        print(f"Zapisano zrzut ekranu GUI (widok pojedynczy): {out1}")
 
         # 2. Screenshot of 2x2 comparison mode in GUI on Zbiornik_3
         window.cmb_method.setCurrentIndex(ShorelineDetectionWindow.METHOD_COMPARE_ALL)
@@ -48,7 +53,7 @@ def main() -> None:
         app.processEvents()
         out2 = plots_dir / "GUI_widok_porownanie_4_metod.png"
         window.grab().save(str(out2))
-        print(f"Zapisano zrzut ekranu GUI (widok 2x2): {out2.relative_to(root)}")
+        print(f"Zapisano zrzut ekranu GUI (widok 2x2): {out2}")
         return
 
     sys.exit(app.exec())
