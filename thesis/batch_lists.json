@@ -1,0 +1,251 @@
+[
+  {
+    "op": "horizontal-rule"
+  },
+  {
+    "op": "heading",
+    "text": "Spis tabel",
+    "level": "1",
+    "font_family": "Arial",
+    "font_size": 20,
+    "bold": true,
+    "text_color": "#000000",
+    "alignment": "START",
+    "space_above": 36,
+    "space_below": 24
+  },
+  {
+    "op": "append",
+    "text": "Tabela 1.1. Klasyfikacja punktów w standardzie ASPRS LAS 1.4 istotna w procesie detekcji zbiorników wodnych",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Tabela 2.1. Charakterystyka syntetycznych i rzeczywistych zbiorów danych LiDAR wykorzystanych w badaniach",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Tabela 2.2. Zestawienie bibliotek języka Python wykorzystanych do budowy systemu detekcji i ewaluacji",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Tabela 3.1. Moduły opracowanego systemu i ich odpowiedzialność",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Tabela 4.1. Wyniki porównania czterech metod detekcji na syntetycznych zbiorach kontrolnych",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Tabela 4.2. Wyniki porównania czterech metod detekcji na rzeczywistych danych GUGiK dla Szczecina",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Tabela 4.3. Średnie wartości IoU dla wszystkich pięciu zbiorów danych",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "horizontal-rule"
+  },
+  {
+    "op": "heading",
+    "text": "Spis rysunków",
+    "level": "1",
+    "font_family": "Arial",
+    "font_size": 20,
+    "bold": true,
+    "text_color": "#000000",
+    "alignment": "START",
+    "space_above": 36,
+    "space_below": 24
+  },
+  {
+    "op": "append",
+    "text": "Rysunek 4.1. Porównanie wykrytych linii brzegowych dla zbioru Zbiornik_1_Regularny",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Rysunek 4.2. Porównanie wykrytych linii brzegowych dla zbioru Zbiornik_2_Nieregularny_Wyspa",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Rysunek 4.3. Porównanie wykrytych linii brzegowych dla zbioru Zbiornik_3_Roslinnosc_ZmiennaGestosc",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Rysunek 4.4. Porównanie wykrytych linii brzegowych dla Jeziora Szmaragdowego w Szczecinie",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Rysunek 4.5. Porównanie wykrytych linii brzegowych dla Stawu Brodowskiego w Szczecinie",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Rysunek 4.6. Okno aplikacji GUI w trybie pojedynczym dla metody Adaptive Alpha-Shape",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Rysunek 4.7. Okno aplikacji GUI w trybie porównawczym czterech metod detekcji",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "horizontal-rule"
+  },
+  {
+    "op": "heading",
+    "text": "Spis kodów źródłowych",
+    "level": "1",
+    "font_family": "Arial",
+    "font_size": 20,
+    "bold": true,
+    "text_color": "#000000",
+    "alignment": "START",
+    "space_above": 36,
+    "space_below": 24
+  },
+  {
+    "op": "append",
+    "text": "Kod źródłowy 3.1 Estymacja rzędnej zwierciadła wody i filtracja punktów lądowych",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Kod źródłowy 3.2 Wektoryzowane wyznaczanie promieni okręgów opisanych",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  },
+  {
+    "op": "append",
+    "text": "Kod źródłowy 3.3 Rdzeń autorskiego algorytmu Adaptive Alpha-Shape",
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "bold": false,
+    "italic": false,
+    "alignment": "START",
+    "indent_first_line": 0.0,
+    "space_above": 0,
+    "space_below": 4
+  }
+]

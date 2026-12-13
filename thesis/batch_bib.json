@@ -1,0 +1,797 @@
+[
+  {
+    "op": "heading",
+    "text": "Bibliografia",
+    "level": "1",
+    "font_family": "Arial",
+    "font_size": 20,
+    "bold": true,
+    "text_color": "#000000",
+    "alignment": "START",
+    "space_above": 36,
+    "space_below": 24
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[1] American Society for Photogrammetry and Remote Sensing (ASPRS): ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "LAS Specification Version 1.4 – R15",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". ASPRS, Bethesda, 2019.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[2] Barber C. B., Dobkin D. P., Huhdanpaa H.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "The Quickhull algorithm for convex hulls",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". ACM Transactions on Mathematical Software, 22(4), str. 469–483, 1996.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[3] Brzank A., Heipke C., Goepfert J., Soergel U.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Aspects of generating precise digital terrain models in the Wadden Sea from lidar – water classification and structure line extraction",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". ISPRS Journal of Photogrammetry and Remote Sensing, 63(5), str. 510–528, 2008.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[4] Butler H., Chambers B., Hartzell P., Glennie C.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "PDAL: The Point Data Abstraction Library",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Computers & Geosciences, 148, art. 104680, 2021.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[5] Edelsbrunner H., Kirkpatrick D. G., Seidel R.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "On the shape of a set of points in the plane",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". IEEE Transactions on Information Theory, 29(4), str. 551–559, 1983.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[6] Edelsbrunner H., Mücke E. P.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Three-dimensional alpha shapes",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". ACM Transactions on Graphics, 13(1), str. 43–72, 1994.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[7] Gillies S. i in.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Shapely: manipulation and analysis of geometric objects in the Cartesian plane",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Dokumentacja techniczna biblioteki Shapely 2.0, https://shapely.readthedocs.io, 2023.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[8] Główny Urząd Geodezji i Kartografii (GUGiK): ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Standardy techniczne tworzenia i aktualizacji danych pomiarowych NMT oraz chmur punktów skaningu laserowego (ISOK)",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". GUGiK, Warszawa, https://www.geoportal.gov.pl, 2022.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[9] Gotlib D., Iwaniak A., Olszewski R.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "GIS. Obszary zastosowań",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Wydawnictwo Naukowe PWN, Warszawa, 2007.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[10] Höfle B., Vetter M., Pfeifer N., Mandlburger G., Stötter J.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Water surface mapping from airborne laser scanning using signal intensity and elevation data",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Earth Surface Processes and Landforms, 34(12), str. 1635–1649, 2009.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[11] Jordahl K. i in.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "GeoPandas: Python tools for geographic data",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Zenodo, https://geopandas.org, 2020.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[12] Kraus K., Pfeifer N.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Determination of terrain models in wooded areas with airborne laser scanner data",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". ISPRS Journal of Photogrammetry and Remote Sensing, 53(4), str. 193–203, 1998.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[13] Kurczyński Z., Bakuła K.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Generowanie referencyjnego numerycznego modelu terenu o zasięgu krajowym w oparciu o lotnicze skanowanie laserowe w projekcie ISOK",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Archiwum Fotogrametrii, Kartografii i Teledetekcji, wydanie specjalne, str. 59–68, 2013.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[14] Mandlburger G., Pfennigbauer M., Pfeifer N.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Analyzing near water surface penetration in laser bathymetry – A case study at the River Pielach",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences, II-5/W2, str. 175–180, 2013.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[15] Montaigu T. i in.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Laspy: Python library for reading, modifying and creating LAS/LAZ LiDAR files",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Dokumentacja techniczna, https://laspy.readthedocs.io, 2024.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[16] Moreira A., Santos M. Y.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Concave hull: A k-nearest neighbours approach for the computation of the region occupied by a set of points",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Proceedings of the 2nd International Conference on Computer Graphics Theory and Applications (GRAPP), str. 61–68, Barcelona, 2007.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[17] Patejuk K., Pałka P.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Zastosowanie uogólnionych α-kształtów do rekonstrukcji obrysów obiektów z chmur punktów LiDAR",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Roczniki Geomatyki, 18(3), str. 45–56, 2020.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[18] Preparata F. P., Shamos M. I.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Geometria obliczeniowa. Wprowadzenie",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Wydawnictwa Naukowo-Techniczne, Warszawa, 2003.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[19] Rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 27 lipca 2021 r.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "W sprawie bazy danych obiektów topograficznych oraz bazy danych obiektów ogólnogeograficznych, a także standardowych opracowań kartograficznych",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Dziennik Ustaw 2021, poz. 1482, 2021.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[20] Shan J., Toth C. K. (red.): ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Topographic Laser Ranging and Scanning: Principles and Processing",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". CRC Press, Boca Raton, 2018.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[21] Smeeckaert J., Mallet C., David N., Chehata N., Ferraz A.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Large-scale classification of water areas using airborne topographic lidar data",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Remote Sensing of Environment, 138, str. 134–148, 2013.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[22] Summerfield M.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Rapid GUI Programming with Python and Qt",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Prentice Hall, Upper Saddle River, 2015.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[23] Virtanen P. i in.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "SciPy 1.0: Fundamental algorithms for scientific computing in Python",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Nature Methods, 17, str. 261–272, 2020.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[24] Vosselman G., Maas H.-G. (red.): ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Airborne and Terrestrial Laser Scanning",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Whittles Publishing, Dunbeath, 2010.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[25] Wehr A., Lohr U.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "Airborne laser scanning – an introduction and overview",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". ISPRS Journal of Photogrammetry and Remote Sensing, 54(2–3), str. 68–82, 1999.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "rich-text",
+    "font_family": "Times New Roman",
+    "font_size": 11,
+    "alignment": "JUSTIFIED",
+    "space_below": 4,
+    "runs": [
+      {
+        "text": "[26] Xu S., Ye N., Xu S.: ",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": "A new method for shoreline extraction from airborne LiDAR point clouds",
+        "bold": false,
+        "italic": true,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      },
+      {
+        "text": ". Remote Sensing Letters, 10(5), str. 496–505, 2019.",
+        "bold": false,
+        "italic": false,
+        "font_family": "Times New Roman",
+        "font_size": 11
+      }
+    ]
+  },
+  {
+    "op": "horizontal-rule"
+  }
+]
